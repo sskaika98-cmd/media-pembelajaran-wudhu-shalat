@@ -3255,19 +3255,18 @@ function tutupPopupSambutan() {
 }
 document.addEventListener("DOMContentLoaded", function () {
     const audio = document.getElementById("audioSambutan");
-    const tombol = document.getElementById("tombolSuara");
 
     if (!audio) return;
 
     audio.volume = 1;
 
-    audio.play().then(function () {
-        if (tombol) tombol.style.display = "none";
-    }).catch(function () {
-        if (tombol) tombol.style.display = "inline-block";
+    // Mencoba memutar suara otomatis
+    audio.play().catch(function () {
+        console.log("Suara otomatis dibatasi oleh browser.");
     });
 });
 
+// Tombol untuk memutar ulang suara
 function putarSapaan() {
     const audio = document.getElementById("audioSambutan");
 
@@ -3277,6 +3276,7 @@ function putarSapaan() {
     }
 }
 
+// Menutup popup sambutan
 function tutupPopupSambutan() {
     const popup = document.getElementById("popupSambutan");
 
