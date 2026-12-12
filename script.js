@@ -2128,15 +2128,17 @@ function bukaVideoShalat() {
 
             <div class="video-wrapper">
                 <iframe
-                    src="https://www.youtube-nocookie.com/embed/4n16ldBAzns"
+                    src="https://www.youtube-nocookie.com/embed/x4C8ppIgQoA"
                     title="Video Edukasi Tata Cara Shalat"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
                     allowfullscreen>
                 </iframe>
             </div>
         </div>
     `;
 }
+
 
 
 
