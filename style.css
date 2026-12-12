@@ -1232,3 +1232,17 @@ footer {
     height: 100%;
     border: none;
 }
+#tombolSuara {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 12px auto;
+}
