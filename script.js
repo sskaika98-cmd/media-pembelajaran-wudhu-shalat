@@ -3253,32 +3253,46 @@ function tutupPopupSambutan() {
         audio.currentTime = 0;
     }
 }
+
 document.addEventListener("DOMContentLoaded", function () {
     const audio = document.getElementById("audioSambutan");
+    const tombolMulai = document.getElementById("tombolMulai");
 
-    if (!audio) return;
+    if (!audio || !tombolMulai) return;
 
-    audio.volume = 1;
+    tombolMulai.disabled = true;
+    tombolMulai.textContent = "Tunggu suara selesai...";
 
-    // Mencoba memutar suara otomatis
+    audio.addEventListener("ended", function () {
+        tombolMulai.disabled = false;
+        tombolMulai.textContent = "Mulai Belajar →";
+    });
+
     audio.play().catch(function () {
-        console.log("Suara otomatis dibatasi oleh browser.");
+        tombolMulai.textContent = "Putar suara terlebih dahulu";
     });
 });
 
-// Tombol untuk memutar ulang suara
 function putarSapaan() {
     const audio = document.getElementById("audioSambutan");
+    const tombolMulai = document.getElementById("tombolMulai");
 
-    if (audio) {
-        audio.currentTime = 0;
-        audio.play();
-    }
+    if (!audio || !tombolMulai) return;
+
+    tombolMulai.disabled = true;
+    tombolMulai.textContent = "Tunggu suara selesai...";
+
+    audio.currentTime = 0;
+    audio.play().catch(function () {
+        tombolMulai.textContent = "Putar suara terlebih dahulu";
+    });
 }
 
-// Menutup popup sambutan
 function tutupPopupSambutan() {
+    const audio = document.getElementById("audioSambutan");
     const popup = document.getElementById("popupSambutan");
+
+    if (audio && !audio.ended) return;
 
     if (popup) {
         popup.style.display = "none";

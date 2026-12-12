@@ -268,9 +268,11 @@
 
     <script src="script.js"></script>
 
-    <!-- POP-UP SAMBUTAN -->
+ 
+<!-- POP-UP SAMBUTAN -->
 <div id="popupSambutan" class="popup-sambutan">
     <div class="isi-popup">
+
         <img src="assets/anak_melambai.gif" alt="Anak melambai">
 
         <h1>Assalamu'alaikum!</h1>
@@ -281,37 +283,24 @@
             sambil bermain. Yuk, belajar bersama!
         </p>
 
-                <button onclick="tutupPopupSambutan()">
-            Mulai Belajar →
+        <audio id="audioSambutan"
+               src="assets/voice_sapaan.mp3"
+               preload="auto"></audio>
+
+        <button id="tombolSuara" onclick="putarSapaan()">
+            🔊 Putar Suara Assalamu'alaikum
         </button>
 
-       <!-- POP-UP SAMBUTAN -->
-<div id="popupSambutan" class="popup-sambutan">
-    <div class="isi-popup">
+        <button id="tombolMulai"
+                onclick="tutupPopupSambutan()"
+                disabled>
+            Tunggu suara selesai...
+        </button>
 
-        <img src="assets/anak_melambai.gif" alt="Anak melambai">
-
-        <h1>Assalamu'alaikum!</h1>
-        <h3>Halo, teman-teman semuanya!</h3>
-
-        <p>Mari kita belajar wudhu dan shalat sambil bermain. Yuk, belajar bersama!</p>
-
-       <audio id="audioSambutan"
-       src="assets/voice_sapaan.mp3"
-       preload="auto"></audio>
-
-<button id="tombolSuara"
-        onclick="putarSapaan()">
-    🔊 Putar Suara Assalamu'alaikum
-</button>
-
-<button onclick="tutupPopupSambutan()">
-    Mulai Belajar →
-</button>
-    </div>
-</div>
     </div>
 </div>
 </body>
+</html>
+
 </html>
  
