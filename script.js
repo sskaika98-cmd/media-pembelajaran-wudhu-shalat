@@ -3257,15 +3257,15 @@ document.addEventListener("DOMContentLoaded", function () {
     const audio = document.getElementById("audioSambutan");
     const tombol = document.getElementById("tombolSuara");
 
-    if (audio) {
-        audio.currentTime = 0;
+    if (!audio) return;
 
-        audio.play().then(function () {
-            if (tombol) tombol.style.display = "none";
-        }).catch(function () {
-            if (tombol) tombol.style.display = "inline-block";
-        });
-    }
+    audio.volume = 1;
+
+    audio.play().then(function () {
+        tombol.style.display = "none";
+    }).catch(function () {
+        tombol.style.display = "inline-block";
+    });
 });
 
 function putarSapaan() {
