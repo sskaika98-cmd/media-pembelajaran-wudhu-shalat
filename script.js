@@ -3262,9 +3262,9 @@ document.addEventListener("DOMContentLoaded", function () {
     audio.volume = 1;
 
     audio.play().then(function () {
-        tombol.style.display = "none";
+        if (tombol) tombol.style.display = "none";
     }).catch(function () {
-        tombol.style.display = "inline-block";
+        if (tombol) tombol.style.display = "inline-block";
     });
 });
 

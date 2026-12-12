@@ -285,15 +285,33 @@
             Mulai Belajar →
         </button>
 
-        <audio id="audioSambutan"
-       src="assets/voice_sapaan.mp3"
-       preload="auto"></audio>
+       <!-- POP-UP SAMBUTAN -->
+<div id="popupSambutan" class="popup-sambutan">
+    <div class="isi-popup">
 
-<button id="tombolSuara"
-        onclick="putarSapaan()"
-        style="display:none;">
-    🔊 Putar Suara Assalamu'alaikum
-</button>
+        <img src="assets/anak_melambai.gif" alt="Anak melambai">
+
+        <h1>Assalamu'alaikum!</h1>
+        <h3>Halo, teman-teman semuanya!</h3>
+
+        <p>Mari kita belajar wudhu dan shalat sambil bermain. Yuk, belajar bersama!</p>
+
+        <audio id="audioSambutan"
+               src="assets/voice_sapaan.mp3"
+               preload="auto"></audio>
+
+        <button id="tombolSuara"
+                onclick="putarSapaan()"
+                style="display:none;">
+            🔊 Putar Suara Assalamu'alaikum
+        </button>
+
+        <button onclick="tutupPopupSambutan()">
+            Mulai Belajar →
+        </button>
+
+    </div>
+</div>
     </div>
 </div>
 </body>
