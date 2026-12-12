@@ -3253,14 +3253,34 @@ function tutupPopupSambutan() {
         audio.currentTime = 0;
     }
 }
-document.addEventListener("DOMContentLoaded", function() {
+document.addEventListener("DOMContentLoaded", function () {
     const audio = document.getElementById("audioSambutan");
+    const tombol = document.getElementById("tombolSuara");
 
     if (audio) {
         audio.currentTime = 0;
 
-        audio.play().catch(function(error) {
-            console.log("Audio sambutan gagal:", error);
+        audio.play().then(function () {
+            if (tombol) tombol.style.display = "none";
+        }).catch(function () {
+            if (tombol) tombol.style.display = "inline-block";
         });
     }
 });
+
+function putarSapaan() {
+    const audio = document.getElementById("audioSambutan");
+
+    if (audio) {
+        audio.currentTime = 0;
+        audio.play();
+    }
+}
+
+function tutupPopupSambutan() {
+    const popup = document.getElementById("popupSambutan");
+
+    if (popup) {
+        popup.style.display = "none";
+    }
+}
